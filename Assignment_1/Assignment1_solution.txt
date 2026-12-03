@@ -1,0 +1,209 @@
+// Question1
+
+let str = "123";
+console.log(Number(str) + 7);
+
+Question2
+
+let value = 0;
+
+if (value) {
+    console.log("Truthy");
+} else {
+    console.log("Falsy");
+}
+
+
+// Question3
+
+for (let i = 1; i <= 10; i++) {
+    if (i % 2 === 0) {
+        continue;
+    }
+    console.log(i);
+}
+
+
+// Question4
+
+let numbers = [1, 2, 3, 4, 5];
+
+let even = numbers.filter(num => num % 2 === 0);
+
+console.log(even);
+
+
+// Question5
+ 
+let arr1 = [1, 2, 3];
+let arr2 = [4, 5, 6];
+
+let merged = [...arr1, ...arr2];
+
+console.log(merged);
+
+
+// Question6
+
+let day = 2;
+
+switch (day) {
+    case 1:
+        console.log("Sunday");
+        break;
+    case 2:
+        console.log("Monday");
+        break;
+    case 3:
+        console.log("Tuesday");
+        break;
+    case 4:
+        console.log("Wednesday");
+        break;
+    case 5:
+        console.log("Thursday");
+        break;
+    case 6:
+        console.log("Friday");
+        break;
+    case 7:
+        console.log("Saturday");
+        break;
+    default:
+        console.log("Invalid day");
+}
+
+// Question7
+
+let words = ["a", "ab", "abc"];
+
+let lengths = words.map(word => word.length);
+
+console.log(lengths);
+
+
+// Question8
+
+function check(num) {
+    if (num % 3 === 0 && num % 5 === 0) {
+        return "Divisible by both";
+    }
+    return "Not divisible by both";
+}
+
+console.log(check(15));
+
+
+// Question9
+
+const square = (num) => {
+    return num * num;
+}
+
+console.log(square(5));
+
+// Question10
+function personInfo(person) {
+    const { name, age } = person;
+    return `${name} is ${age} years old`;
+}
+
+const person = {
+    name: "John",
+    age: 25
+};
+
+console.log(personInfo(person));
+
+// Question11
+function sum(numbers) {
+    let total = 0;
+
+    for (let i = 0; i < numbers.length; i++) {
+        total += numbers[i];
+    }
+
+    return total;
+}
+
+console.log(sum(1, 2, 3, 4, 5));
+
+
+// Question12
+
+function message() {
+    return new Promise((resolve , reject) => {
+        setTimeout(() => {
+            resolve("Success");
+        }, 3000);
+    });
+}
+
+message().then((result) => {
+    console.log(result);
+});
+
+
+
+// Question13
+
+function largest(arr) {
+    let max = arr[0];
+
+    for (let i = 1; i < arr.length; i++) {
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+    }
+
+    return max;
+}
+
+console.log(largest([1, 3, 7, 2, 4]));
+
+
+// Question14
+
+function getKeys(obj) {
+    return Object.keys(obj);
+}
+
+const person = {
+    name: "John",
+    age: 30
+};
+
+console.log(getKeys(person));
+
+
+// Question15
+function splitWords(str) {
+    return str.split(" ");
+}
+
+console.log(splitWords("The quick brown fox"));
+
+
+
+
+// essay
+
+//q1 = 
+//forEach is used only with arrays and cannot use break or continue. 
+// for...of works with iterable objects and allows break, continue, and await
+
+ // q2 =  
+ // Hoisting moves declarations to the top of their scope. 
+ // The TDZ is the time before a let or const variable is initialized, and accessing it throws a ReferenceError
+
+// q3 = 
+// == compares values after type coercion, 
+// === compares both value and type without coercion
+
+// q4 = 
+// try contains code that may throw an error, and catch handles it. 
+// It is important in async operations to catch errors from await and prevent the program from crashing.
+
+// q5 = 
+// Type conversion is changing a type manually like Number("10")
+//Coercion is automatic type conversion by JavaScript like "6" + 1 gives "61"
